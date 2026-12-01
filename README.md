@@ -161,12 +161,19 @@ calculated by the trained Random Forest model.
 
 ## Visualizations
 
-The Jupyter Notebook includes:
+### Accuracy Comparison
 
-- Accuracy comparison of all four models.
-- Random Forest confusion matrix.
-- Top 15 feature importance graph.
-- Classification reports.
+![Accuracy Comparison](results/accuracy_comparison.png)
+
+### Random Forest Confusion Matrix
+
+![Confusion Matrix](results/confusion_matrix.png)
+
+### Feature Importance
+
+![Feature Importance](results/feature_importance.png)
+
+Detailed classification reports are available in the Jupyter Notebook.
 
 ## Sample Prediction
 
